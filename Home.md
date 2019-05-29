@@ -1,10 +1,10 @@
-#IT1
+# IT1
 ## HTML
 ## CSS
 ## Databaser
 ### postgres
 
-#IT2
+# IT2
 ## HTML
 ## CSS
 ## Javascript
